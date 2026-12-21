@@ -1,16 +1,26 @@
-## Hi there 👋
+Hi, I'm Ravi Naufal 👋
 
-<!--
-**Ravi24167/Ravi24167** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+RPL Student | Web Developer
 
-Here are some ideas to get you started:
+I'm a vocational high school student focused on web development, especially building practical web applications and digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning through real projects, exploring new technologies, and improving my development skills.
+
+Tech Stack
+
+- PHP & Laravel
+- HTML, CSS, JavaScript
+- MySQL
+- Git & GitHub
+
+Selected Projects
+
+- Kopi Jendela — Coffee brand website with a digital menu and ordering flow.
+- Ruang BK — School counseling and appointment management application.
+- Aqiqah — Web-based application for an Aqiqah business.
+
+Connect
+
+- GitHub: "@Ravi24167" (https://github.com/Ravi24167)
+
+Always learning, building, and improving.
